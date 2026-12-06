@@ -1,98 +1,141 @@
-<a href="https://github.com/URLeeo">
-  <img src="assets/header.svg" width="100%" alt="Aslan Mammadzada — Backend Developer, C# / .NET" />
-</a>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C3E50,45:FD746C,100:FFA751&height=220&section=header&text=Hey,%20I'm%20Aslan%20Mammadzada&fontSize=38&fontColor=FFF8E7&fontAlign=50&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20C%23%20/%20.NET%20%E2%80%A2%20Backend%20%2B%20AppSec&descAlign=50&descAlignY=58&descSize=18&descColor=FFF8E7&animation=fadeIn" width="100%" alt="header banner" />
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="developer desk" width="480" />
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=4F8FD1&center=true&vCenter=true&width=620&lines=C%23+%2F+.NET+Backend+Developer;Entity+Framework+Core+%7C+REST+APIs;Backend+Dev+%2B+Application+Security;Always+shipping+something+new" alt="Typing SVG" />
 
 <p>
-  <a href="https://www.linkedin.com/in/aslan-mammadzada">LinkedIn</a> ·
-  <a href="mailto:mammadzadaaslan05@gmail.com">mammadzadaaslan05@gmail.com</a> ·
-  Baku, Azerbaijan
+  <a href="https://www.linkedin.com/in/aslan-mammadzada"><img src="https://img.shields.io/badge/LinkedIn-112240?style=for-the-badge&logo=linkedin&logoColor=CCD6F6" /></a>
+  <a href="mailto:mammadzadaaslan05@gmail.com"><img src="https://img.shields.io/badge/Email-112240?style=for-the-badge&logo=gmail&logoColor=CCD6F6" /></a>
+  <a href="https://github.com/URLeeo"><img src="https://img.shields.io/badge/GitHub-112240?style=for-the-badge&logo=github&logoColor=CCD6F6" /></a>
 </p>
 
-I build backend services in **C# and ASP.NET Core**: REST APIs, auth flows, EF Core data layers, and the boring parts that keep them fast under load. I've been doing it commercially since mid-2025.
+</div>
 
-I'm also a final-year Information Security student and in the Technion Red Team program, so I read my own code the way an attacker would. Backend comes first; security is how I check it.
+<br/>
 
-```csharp
-var builder = WebApplication.CreateBuilder(args);
+<div align="center">
+<img src="assets/ribbon-about.svg" width="420" alt="About Me" />
+</div>
 
-builder.Services
-    .AddDbContext<AppDbContext>(o => o.UseNpgsql(cs))   // or SQL Server
-    .AddStackExchangeRedisCache(o => o.Configuration = redis)
-    .AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(Program).Assembly))
-    .AddValidatorsFromAssemblyContaining<Program>();
+<img align="right" width="150" src="assets/emblem-shield.svg" alt="shield emblem" />
 
-builder.Services.AddAuthentication().AddJwtBearer();     // + refresh tokens, RBAC
-
-var app = builder.Build();
-app.UseAuthentication();
-app.UseAuthorization();
-app.MapGroup("/api").RequireAuthorization();
-app.Run();                                               // this is most of my day
+```bash
+aslan@dev:~$ whoami
 ```
+> Backend Developer · C# / .NET · also doing Application Security
 
-### Work
+```bash
+aslan@dev:~$ cat about.txt
+```
+> I mainly work with ASP.NET Core, EF Core, and relational databases.
+> Building and maintaining APIs, auth flows, and backend infrastructure.
+>
+> Finishing a B.Sc. in Information Security at Azerbaijan Technical University.
+> Also doing Red Team training on the side. Backend development and
+> Application Security, both at once.
+>
+> I build full game engines in C# for fun too. Check out BLACKOUT below.
 
-| | |
-|---|---|
-| **Kronos Enterprises** · Software Developer<br><sub>Dec 2025 – Feb 2026 · remote contract</sub> | Backend for an international sports-event platform in Abu Dhabi. Logged the badge-generation path, found the slow DB lookups, fixed the queries and added Redis caching: **20 min → 13 min (−35%)**. Throttled bulk generation so Azure queues stayed stable during live events, and moved routine rule changes into config. |
-| **RB Group of Companies** · Backend Developer<br><sub>Jul 2025 – Nov 2025</sub> | Rebuilt a legacy app in **3 weeks**, splitting 15+ endpoints into modular services. Real-time chat and video calls with SignalR, vacancy management, dynamic filters, and distance-based job search. Reworked validation and exception handling; fixed the CORS issues that were breaking the frontend. |
-| **INNOWAY Academy** · Backend Intern → Instructor<br><sub>Jun 2025 – Aug 2025</sub> | Built .NET / EF Core features with Redis, RabbitMQ and Kafka, then taught the same material: SOLID, Clean Architecture, code review. |
+<br/>
 
-### Projects
+## 🧩 Skills
 
-**.NET**
+<div align="center">
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Nexora**](https://github.com/URLeeo/Nexora.Web) | Multi-tenant business management. Per-org data isolation, Owner/Staff roles, automatic stock movements on orders, Excel bulk import, soft deletes via global query filters. | .NET 10 · MVC · EF Core 10 · SQL Server · Identity |
-| [**AboutMeApp**](https://github.com/URLeeo/AboutMeApp) | Portfolio and CV API in Clean Architecture layers. JWT with refresh tokens, roles, validation, public CV links. | ASP.NET Core 8 · EF Core · FluentValidation · AutoMapper |
-| [**GlorriJob**](https://github.com/URLeeo/GlorriJob) | Job search API, team of three. I did the generic repository layer, paginated services, auth and token services. | ASP.NET Core · EF Core · PostgreSQL · JWT |
-| [**BLACKOUT**](https://github.com/URLeeo/BLACKOUT-Survive-the-Dark) | Top-down survival game, engine written from scratch in C#. For fun. | C# |
+<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode,java,postgres,mysql,docker,git,postman&theme=dark&perline=10" />
+<img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/microsoft-sql-server.svg" alt="SQL Server / SSMS" width="48" height="48" style="margin: 4px;" />
 
-**Security**
+</div>
 
-| Project | What it does | Stack |
-|---|---|---|
-| **FailSafe** <sub>(private)</sub> | Email security and phishing triage. Team of six; I own the repo. SPF/DKIM/DMARC/MTA-STS audits with a path to `p=reject`, lookalike-domain detection, SOAR-style case scoring, CSRF, lockout, custom SOC roles, SSRF-guarded lookups. **700+ tests.** | Python · FastAPI · SQLite · Docker |
-| [**cve-report-tool**](https://github.com/URLeeo/cve-report-tool) | CLI that merges NVD, CISA KEV, Exploit-DB and Vulmon, then scores patch urgency P1–P4. Led a team of five. | Python |
+<br/>
 
-**Java** <sub>(second stack)</sub>
+## 🛡️ Security
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Umbrelio LMS**](https://github.com/URLeeo/Umbrelio-LMS) | Built the whole assessment module: quizzes, submissions, auto-scoring, duplicate-submission block, role checks. | Java 21 · Spring Boot · Spring Security · JPA |
-| [**Loopin**](https://github.com/the-loopin) | Local events platform, **2nd place** at IT SkillSprint. JUnit tests for the API, map and card features in Next.js. | Spring Boot · Next.js · JUnit |
+> Alongside backend work, I'm doing Red Team training at the Azerbaijan
+> Cybersecurity Center. Started with Linux and networking fundamentals, then
+> moved into Active Directory, PowerShell, and security gateways. Now I'm on
+> the offensive side: penetration testing, web application hacking, OSINT,
+> and red vs. blue exercises, plus cloud security.
+>
+> I'm not choosing one over the other. Backend development and Application
+> Security, side by side. Currently working toward the CWES certification.
 
-### Stack
+<br/>
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://streak-stats.demolab.com/?user=URLeeo&hide_border=true&background=0A192F&border=112240&stroke=0A192F&ring=4F8FD1&fire=4F8FD1&currStreakNum=CCD6F6&sideNums=CCD6F6&currStreakLabel=8892B0&sideLabels=8892B0&dates=8892B0" alt="GitHub Streak" />
+
+</div>
+
+<br/>
+
+## 💼 Experience
 
 ```text
-Aslan.Backend (net10.0)
-├── core ........ C#, ASP.NET Core (Web API, MVC), EF Core, LINQ, SignalR
-├── design ...... Clean Architecture, CQRS / MediatR, Repository + UoW, SOLID
-├── data ........ PostgreSQL, SQL Server, MySQL, Redis, Cosmos DB, migrations
-├── messaging ... RabbitMQ, Kafka, Azure queues
-├── quality ..... xUnit, NUnit, FluentValidation, Swagger / OpenAPI
-├── ops ......... Docker, Compose, CI/CD, Azure, Git
-└── also ........ Java 21 + Spring Boot, Python, TypeScript
-
-Aslan.Security
-├── web ......... OWASP Top 10, Burp Suite, ZAP, API testing, JWT / OAuth 2.0
-├── infra ....... Active Directory, privilege escalation, Nmap, Metasploit, Wireshark
-└── now ......... working toward HTB CWES
+- Dec 2025 – Feb 2026   Software Developer @ Kronos Enterprises Pty Ltd
+|     Built C#/.NET backend services for an international sports-event
+|     platform in Abu Dhabi. Added targeted logging to trace slow DB
+|     lookups in badge generation, cutting processing time 35% (20 to 13 min).
+|     Simplified the logic so routine changes need a config value, not
+|     a rewrite.
+|
+- Jul 2025 – Nov 2025    Backend Developer @ RB Group of Companies
+|     Helped rebuild a legacy app in 3 weeks: modernized backend code,
+|     reorganized 15+ API endpoints into modular services, fixed CORS
+|     + integration issues. Shipped real-time video/chat, vacancy
+|     management, dynamic filtering, geolocation search.
+|
+- Jun 2025 – Aug 2025    Backend Dev Intern & Instructor @ INNOWAY Academy
+      Learned C#/.NET, EF Core, and REST APIs hands-on, then taught
+      them: reviewed student code, ran SOLID / clean-architecture
+      lessons, helped debug GitHub issues.
 ```
 
-### Security track
+<br/>
 
-Technion Red Team program at the Azerbaijan Cybersecurity Center: Active Directory, web app hacking, OSINT, penetration testing and red vs. blue exercises. On the side, PortSwigger Web Security Academy and Hack The Box labs, working toward **HTB CWES**.
+<div align="center">
+<img src="assets/ribbon-projects.svg" width="420" alt="Projects" />
+</div>
 
-### Activity
+```text
+drwxr-xr-x  Nexora/            business management · orgs, inventory, auto stock
+drwxr-xr-x  Loopin/            event discovery · Spring Boot + Next.js, co-built
+drwxr-xr-x  GlorriJob/         job platform · geolocation search, EF Core + Aiven
+drwxr-xr-x  BLACKOUT/          top-down survival game, built from scratch in C#
+drwxr-xr-x  AboutMeApp/        portfolio REST API · JWT auth, refresh tokens
+drwxr-xr-x  cve-report-tool/   CLI merging NVD + Exploit-DB + CISA KEV + Vulmon
+```
 
-<a href="https://github.com/URLeeo">
-  <img src="https://streak-stats.demolab.com/?user=URLeeo&hide_border=true&background=0D1117&stroke=30363D&ring=512BD4&fire=B9A8FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=B9A8FF&sideLabels=8B949E&dates=8B949E&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak" />
-</a>
+<br/>
 
-### Education
+## 🎓 Education
 
-B.Sc. Information Security, Azerbaijan Technical University · 2023 – 2027<br>
-Ironhack, Software Development + AI · 2026<br>
-Code Academy, Software Development · 2025 – 2026
+```text
+[2023 – Present]  B.Sc. Information Security: Azerbaijan Technical University
+[2026 (Jul–Now)]  Red Team Training (Technion program): Azerbaijan Cybersecurity Center
+[2026 (Feb–Jul)]  Software Development + AI Bootcamp: Ironhack
+[2025 – 2026   ]  Software Development: Code Academy | CodeForFuture
+[2024 – 2025   ]  Backend Development: INNOWAY Academy
+```
+
+<br/>
+
+<div align="center">
+
+<img src="assets/ribbon-contact.svg" width="420" alt="Let's Connect" />
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/aslan-mammadzada"><img src="https://img.shields.io/badge/LinkedIn-112240?style=for-the-badge&logo=linkedin&logoColor=CCD6F6" /></a>
+<a href="mailto:mammadzadaaslan05@gmail.com"><img src="https://img.shields.io/badge/Email-112240?style=for-the-badge&logo=gmail&logoColor=CCD6F6" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=URLeeo&style=for-the-badge&color=112240&label=Profile+Views&labelColor=0A192F" alt="Profile views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFA751,45:FD746C,100:2C3E50&height=100&section=footer" width="100%" />
+
+</div>
