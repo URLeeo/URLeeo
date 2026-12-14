@@ -4,7 +4,6 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="developer desk" width="480" />
 <br/>
-<sub>Pixel art by kirokaze</sub>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=4F8FD1&center=true&vCenter=true&width=620&lines=C%23+%2F+.NET+Backend+Developer;Entity+Framework+Core+%7C+REST+APIs;Backend+Dev+%2B+Application+Security;Always+shipping+something+new" alt="Typing SVG" />
 
